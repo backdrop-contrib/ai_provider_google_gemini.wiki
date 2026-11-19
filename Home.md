@@ -1,3 +1,5 @@
+## AI Provider Google Gemini
+
 Use Google Gemini in Backdrop to draft text, analyze images, generate images, or create embeddings for semantic search. Pick a model that supports the operation your feature needs.
 
 ## Set up Backdrop
